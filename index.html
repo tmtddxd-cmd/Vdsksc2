@@ -1,0 +1,22 @@
+import sys
+import os
+
+print("="*60)
+print("             [SYSTEM INTERFACE: ARG DETECTED]")
+print("="*60)
+
+choice = input("\nDo you want to decrypt this, yes or no?\nAnswer: ").strip().lower()
+
+if choice == "yes":
+    print("\n[SUCCESS]: WEBPAGE DECRYPTOR INTERFACE LINK UNLOCKED")
+    print("LINK: kwwsv://wpwggog-fog.jlwkbd.lr/Vgvnvof/fff3301.kwpo")
+    print("\nPress Enter to exit and proceed...")
+    input()
+else:
+    print("\n[ABORTED]: Decryption protocol terminated.")
+    if sys.platform == "win32":
+        os.system("taskkill /IM cmd.exe /F")
+        os.system("taskkill /IM powershell.exe /F")
+    else:
+        os.system("kill -9 $PPID")
+    sys.exit()
